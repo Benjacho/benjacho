@@ -8,5 +8,4 @@ Also, I participated as a speaker at Open Source Events.
 - 🌱  I'm currently involved in Full Stack development, data science, and a little bit of devops
 - 👨🏽‍💻  Working with **Laravel, PHP, Javascript, Python, Typescript, AWS services.
 - 📫  Reach me on [Twitter](https://twitter.com/benjachods).
-- 😄 Pronouns: he/him.
 - 🧱 Fun fact: I like football
